@@ -1,1 +1,48 @@
-# tfg-dam-app-musica
+# 🎵 Jam!
+
+**Ciclo Formativo:** Desarrollo de Aplicaciones Multiplataforma (DAM)  
+**Autor:** Samuel Felipe Camargo López  
+**Curso Académico:** 2026 / 2027  
+
+---
+
+## 📋 Índice
+1. [Introducción](#introducción)
+2. [Funcionalidades y Tecnologías](#funcionalidades-y-tecnologías)
+3. [Guía de Instalación](#guía-de-instalación)
+4. [Guía de Uso](#guía-de-uso)
+5. [Documentación y Diseño](#documentación-y-diseño)
+6. [Conclusión](#conclusión)
+7. [Contribuciones y Referencias](#contribuciones-y-referencias)
+8. [Licencia](#licencia)
+9. [Contacto](#contacto)
+
+---
+
+## 📖 Introducción
+* **Descripción:** Aplicación móvil para Android orientada al aprendizaje estructurado de teoría musical y entrenamiento auditivo mediante lecciones interactivas y seguimiento de progreso.
+* **Justificación y Motivación:** Muchos estudiantes abandonan la teoría musical por encontrarla árida o desordenada. Este proyecto busca gamificar el estudio diario en sesiones cortas desde el teléfono móvil.
+* **Objetivos:** 
+  * Ofrecer un itinerario progresivo dividido por niveles y categorías (solfeo, ritmo, armonía).
+  * Evaluar al usuario mediante cuestionarios y ejercicios prácticos con registro de puntuación.
+  * Garantizar la persistencia e integridad de los datos del progreso mediante una base de datos relacional robusta.
+
+---
+
+## ⚙️ Funcionalidades y Tecnologías
+### Funcionalidades previstas (MVP)
+* Registro e inicio de sesión de usuarios con roles (Alumno / Administrador).
+* Catálogo de cursos y lecciones ordenadas por dificultad.
+* Realización de ejercicios tipo test y auditivos con cálculo automático de puntuación.
+* Sistema de logros/niveles basado en puntos de experiencia (XP) acumulados.
+
+### Stack Tecnológico
+* **Cliente Móvil:** Android Nativo (Java + XML) desarrollado en Android Studio.
+* **Base de Datos:** MySQL 8.0 (diseño relacional, índices, triggers y procedimientos almacenados).
+* **Back-End (Fase 2):** API REST desarrollada en Java (Spring Boot) con autenticación segura.
+* **Control de Versiones:** Git y GitHub.
+
+---
+
+## 🛠️ Guía de Instalación
+*(En desarrollo — Actualmente disponible el despliegue de la Base de Datos)*
