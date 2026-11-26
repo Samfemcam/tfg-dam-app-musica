@@ -57,7 +57,6 @@
 
 ## 📂 Documentación y Diseño
 - **Scripts de Base de Datos:** Disponibles en la carpeta `/database` de este repositorio.
-- **Tablero Kanban:** [Enlace a tu tablero de Trello / GitHub Projects](#)
 - **Prototipo UI (Figma):** *Pendiente de enlace - 2ª Evaluación*
 - **Memoria Técnica y Diagramas UML:** *Pendiente de enlace - Entrega Final*
 
